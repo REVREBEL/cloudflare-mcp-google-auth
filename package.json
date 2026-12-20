@@ -20,7 +20,7 @@
 		"zod": "^4.4.3"
 	},
 	"devDependencies": {
-		"typescript": "7.0.2",
+		"typescript": "7.1.2",
 		"wrangler": "^4.125.0"
 	},
 	"allowScripts": {
